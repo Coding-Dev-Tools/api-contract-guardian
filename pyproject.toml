@@ -25,7 +25,7 @@ dependencies = [
     "typer>=0.26.0",
     "rich>=15.0.0",
     "pyyaml>=6.0",
-    "jsonschema>=4.17.0",
+    "jsonschema>=4.26.0",
     "deepdiff>=9.0.0",
 ]
 
